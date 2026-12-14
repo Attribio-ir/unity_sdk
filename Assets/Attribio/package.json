@@ -1,0 +1,13 @@
+{
+    "name": "com.attribio.sdk",
+    "version": "1.0.0",
+    "unity": "2022.3",
+    "displayName": "Attribio",
+    "description": "Attribio SDK for Unity on Android and iOS",
+    "license": "MIT",
+    "homepage": "https://attribio.ir",
+    "author": {
+        "name": "Attribio",
+        "url": "https://attribio.ir"
+    }
+}

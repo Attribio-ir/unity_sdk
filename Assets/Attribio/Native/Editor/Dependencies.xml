@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<dependencies>
+    <androidPackages>
+        <androidPackage spec="com.attribio.sdk:attribio-android:5.7.0"/>
+    </androidPackages>
+    <iosPods>
+        <iosPod name="Attribio" version="5.8.0" minTargetSdk="12.0"/>
+    </iosPods>
+    <remoteSwiftPackage url="https://github.com/yektanet/ios_sdk.git" version="5.8.0">
+        <swiftPackage name="AttribioSdk" replacesPod="Attribio"/>
+    </remoteSwiftPackage>
+</dependencies>
